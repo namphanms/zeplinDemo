@@ -1,0 +1,16 @@
+<div class="style-switcher-container" [ngClass]="selectedStyle">
+  <div class="custom-select-wrapper">
+    <select [(ngModel)]="selectedStyle" class="style-dropdown custom-select">
+      @for (style of styles; track style.value) {
+        <option [value]="style.value">
+          {{ style.label }}
+        </option>
+      }
+    </select>
+    <div class="custom-caret">
+      <svg width="12" height="8" viewBox="0 0 12 8">
+        <path d="M1 1l5 5 5-5" stroke="currentColor" stroke-width="2" fill="none" />
+      </svg>
+    </div>
+  </div>
+</div>
